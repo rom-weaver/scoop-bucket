@@ -1,5 +1,5 @@
 {
-  "version": "0.23.0",
+  "version": "0.24.0",
   "description": "Local-first offline toolkit for ROMs and ROM hack patches",
   "homepage": "https://rom-weaver.com",
   "license": "AGPL-3.0-or-later",
@@ -9,38 +9,38 @@
   "architecture": {
     "64bit": {
       "url": [
-        "https://github.com/rom-weaver/rom-weaver/releases/download/v0.23.0/rom-weaver-win32-x64-msvc.tar.gz",
-        "https://github.com/rom-weaver/rom-weaver/releases/download/v0.23.0/rom-weaver-identify-data.tar.br",
-        "https://github.com/rom-weaver/rom-weaver/releases/download/v0.23.0/rom-weaver-cli-assets.zip"
+        "https://github.com/rom-weaver/rom-weaver/releases/download/v0.24.0/rom-weaver-win32-x64-msvc.tar.gz",
+        "https://github.com/rom-weaver/rom-weaver/releases/download/v0.24.0/rom-weaver-identify-data.tar.br",
+        "https://github.com/rom-weaver/rom-weaver/releases/download/v0.24.0/rom-weaver-cli-assets.zip"
       ],
       "hash": [
-        "fe910a339e501ed23e4a63c57d1799742cd7d17774ccf320a562274def2a21dc",
+        "4fe1be042d9bd7b3b2ffac48bb5112338c208376bd37724f891809f408a1e138",
         "a710a14fcca32aef36015cf7fc8cca9795d7a16f2efa335d4d148f05ac783cbf",
-        "1bff0febe3dec48012cdfdfed252f6f59c1a3d4677ad3b7b29d4594be48aab9c"
+        "18dcc83934a2207efbb483a9f174c7f4d995216c39c86e09a05ef0ccb3bae339"
       ]
     },
     "32bit": {
       "url": [
-        "https://github.com/rom-weaver/rom-weaver/releases/download/v0.23.0/rom-weaver-win32-ia32-msvc.tar.gz",
-        "https://github.com/rom-weaver/rom-weaver/releases/download/v0.23.0/rom-weaver-identify-data.tar.br",
-        "https://github.com/rom-weaver/rom-weaver/releases/download/v0.23.0/rom-weaver-cli-assets.zip"
+        "https://github.com/rom-weaver/rom-weaver/releases/download/v0.24.0/rom-weaver-win32-ia32-msvc.tar.gz",
+        "https://github.com/rom-weaver/rom-weaver/releases/download/v0.24.0/rom-weaver-identify-data.tar.br",
+        "https://github.com/rom-weaver/rom-weaver/releases/download/v0.24.0/rom-weaver-cli-assets.zip"
       ],
       "hash": [
-        "bfb4864fd4bed7e2f30c629f66fe44e94da55607de5fb62b31907c4a5514a1b2",
+        "87e1aae7227f4000573fc5b7471a9b2f3ea03e5a49a9a98fa891b4d5d95b0f3e",
         "a710a14fcca32aef36015cf7fc8cca9795d7a16f2efa335d4d148f05ac783cbf",
-        "1bff0febe3dec48012cdfdfed252f6f59c1a3d4677ad3b7b29d4594be48aab9c"
+        "18dcc83934a2207efbb483a9f174c7f4d995216c39c86e09a05ef0ccb3bae339"
       ]
     },
     "arm64": {
       "url": [
-        "https://github.com/rom-weaver/rom-weaver/releases/download/v0.23.0/rom-weaver-win32-arm64-msvc.tar.gz",
-        "https://github.com/rom-weaver/rom-weaver/releases/download/v0.23.0/rom-weaver-identify-data.tar.br",
-        "https://github.com/rom-weaver/rom-weaver/releases/download/v0.23.0/rom-weaver-cli-assets.zip"
+        "https://github.com/rom-weaver/rom-weaver/releases/download/v0.24.0/rom-weaver-win32-arm64-msvc.tar.gz",
+        "https://github.com/rom-weaver/rom-weaver/releases/download/v0.24.0/rom-weaver-identify-data.tar.br",
+        "https://github.com/rom-weaver/rom-weaver/releases/download/v0.24.0/rom-weaver-cli-assets.zip"
       ],
       "hash": [
-        "16dfca32768ab9edb5890db5cfdc4bd471170033f0ed00652b713887bfe4a16d",
+        "e8a4cbf30a51c938f73d75f69d33a448f9951801a5d7fa7d4ee67609098fb077",
         "a710a14fcca32aef36015cf7fc8cca9795d7a16f2efa335d4d148f05ac783cbf",
-        "1bff0febe3dec48012cdfdfed252f6f59c1a3d4677ad3b7b29d4594be48aab9c"
+        "18dcc83934a2207efbb483a9f174c7f4d995216c39c86e09a05ef0ccb3bae339"
       ]
     }
   },
