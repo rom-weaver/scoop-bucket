@@ -1,7 +1,7 @@
 # scoop-bucket
 
 [Scoop](https://scoop.sh) bucket for [rom-weaver](https://github.com/rom-weaver/rom-weaver),
-a local-first offline toolkit for ROMs and ROM hack patches.
+a free, local-first ROM patcher and toolkit for the command line.
 
 ## Install
 
